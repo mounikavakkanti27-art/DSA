@@ -14,3 +14,53 @@ else:
     print("Stright!")
 
 #----------             
+first =1
+second =2
+print(first + second)
+
+#------- Arrays representation
+a = [4,6,8,9,3]
+print(a[0])
+print(a[1])
+#-----------
+#legth of the array:
+n = len(a)
+#-------
+#range - represents values in the flow based
+print("range values comes from 0 to n-1 ")
+print("range(2,5)- means 2,3,4 it won't include 5.")
+print("range values should flow with gaps: range(2,2,7)--2,4,6")
+#-----For loop
+#for loop to. call everything in the order
+for i in range(n):
+    print(i) 
+#------Types of arrays:
+print("Types od arrays: LIST, TUPLE, SET, DICT")
+print("""
+LIST: is collection which is ordered and changable.Allow duplicates.
+TUPLE: is collection which is ordered and unchagable.Allow Duplicate members.
+SET: is collection which is unordered, unchangable, and unindexed.No Duplicate members.
+DICTIONARY: Is collection which is ordered, and changable, No Duplicate members.
+""")
+
+print("""
+	  Odered	Changeable	Allow-Duplicates
+LIST	Y	       Y	           Y
+TUPLE	Y	       N	           Y
+SET   	N	       N	           N
+DICT	Y	       Y	           N
+""")
+#---------------------------------
+#errors commit
+
+
+
+
+
+
+
+
+    
+
+
+
