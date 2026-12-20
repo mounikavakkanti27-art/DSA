@@ -14,7 +14,7 @@ for i in li:
     print(ans) #it prints values at the every step of count
 
 #Count how many similar values like number of 1's , number 5's etc
-li = [2,1,1,1,4,4,3,5]
+li = [2,1,1,1,4,4,3,5,5,1,2,2]
 ans =0
 n = len(li)
 for i in li:
@@ -22,7 +22,27 @@ for i in li:
         ans = ans+1    
         print(ans) #it print's each and e ery count in upgrade level
 
-#print the values count in the single time
-        
+#print the values count in the single values all at a time
+one = 0
+four = 0
+five = 0
+two = 0
+for i in li:
+    if i == 1:
+        one = one + 1
+    elif i == 4:
+        four = four + 1
+    elif i ==2:
+        two = two + 1    
+    elif i == 5:
+        five = five + 1
+
+print("One value:", one) 
+print("Two value:", two)
+print("Four value:", four)
+print("Five value:", five)
+#------------------------
+
+             
 
 
