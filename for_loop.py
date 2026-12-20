@@ -43,6 +43,3 @@ print("Four value:", four)
 print("Five value:", five)
 #------------------------
 
-             
-
-
