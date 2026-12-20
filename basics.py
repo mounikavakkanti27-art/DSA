@@ -51,7 +51,34 @@ SET   	N	       N	           N
 DICT	Y	       Y	           N
 """)
 #---------------------------------
-#errors commit
+#FOR LOOP END TO END clarification:
+li = [1,3,5,6,7,8]
+n= len(li)
+
+#for with display values directly:
+for i in li:
+    print(i) #HERE values display what ever in the list directly
+
+for i in range(n):
+    print(i)    #print indexes of the list
+
+for i in range(n):
+    print(li[i])   #print valies in the list using array
+
+for i, value in enumerate(li):
+    print(i,value)  #enumerate() helps to print both INDEXES and VALUES
+    # i -represents INDEX and VALUE -represents - VALUE in the LIST
+
+
+          
+
+
+
+
+
+
+
+
 
 
 
