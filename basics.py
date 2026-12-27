@@ -68,6 +68,19 @@ for i in range(n):
 for i, value in enumerate(li):
     print(i,value)  #enumerate() helps to print both INDEXES and VALUES
     # i -represents INDEX and VALUE -represents - VALUE in the LIST
+#-----------
+print("Boolean values always starts with Capital Letters")
+a= True
+b= False
+print(a)
+print(b)
+
+if a:
+    print("It's True!")
+elif b:
+    print("It's False!")  
+else:
+    print("It's Empty!")      
 
 
           
