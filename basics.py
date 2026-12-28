@@ -106,24 +106,3 @@ for i in range(4): #0,1,2,3
         continue
 print("Continue will skip only that particualr value and display all values on the screen execpt that number!")
 #output is : 0,1,3,4
-          
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
