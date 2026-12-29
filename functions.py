@@ -33,4 +33,26 @@ Name(5)
 def Functions(n,s):
     for i in range(n):
         print(s)
-Functions(3,"Vakkanti")        
+Functions(3,"Vakkanti") 
+Functions(4,"SAI")
+Functions(5,"Sontineni")
+
+#------Functional calling----
+def fun(n):
+    print("calling vars")
+    return n+8  #it adds valu with return statement
+match = fun(5)
+print(match)
+
+#-----
+def data(n):
+    #return n+"mounika". -- It will through an error , because cont add number and string
+    return str(n)+" mounika"
+a=data(30)
+print(a)
+#Note: You wanted to print the return statement details: Has to use print while calling the function.
+#if you wanted to print the print the print statements in the function , then Again adding in the print means , it will Display NONE
+#---
+
+
+
