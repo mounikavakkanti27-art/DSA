@@ -52,7 +52,11 @@ a=data(30)
 print(a)
 #Note: You wanted to print the return statement details: Has to use print while calling the function.
 #if you wanted to print the print the print statements in the function , then Again adding in the print means , it will Display NONE
-#---
-
-
+#----------
+#------tables printing-----------
+def table(n):
+    for i in range(1,11):
+        #print(str(n)+"*"+str(i)+"="+str(n*i))
+        print(f"{n}*{i}={n*i}")
+table(4)        
 
