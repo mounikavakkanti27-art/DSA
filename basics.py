@@ -68,26 +68,41 @@ for i in range(n):
 for i, value in enumerate(li):
     print(i,value)  #enumerate() helps to print both INDEXES and VALUES
     # i -represents INDEX and VALUE -represents - VALUE in the LIST
+#-----------
+print("Boolean values always starts with Capital Letters")
+a= True
+b= False
+print(a)
+print(b)
 
+if a:
+    print("It's True!")
+elif b:
+    print("It's False!")  
+else:
+    print("It's Empty!")      
 
-          
+#------
+# Difference Between 5//2 and 5/2: (5//2==2) and 5/2=2.5
+c = 5//2
+d = 5/2
+print(c)
+print(d)
+#----------
 
+#continue and break statements for for loop
 
+#Break statement
+for i in range(5): #0,1,2,3
+    if i ==2:
+        break
+print("It will stop at the number and dont display next numbers") 
+#output is: 0,1
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-
-
-
+#-------Continiue-----
+# Continue will skip only that number and  display reaming all numbers continously! 
+for i in range(4): #0,1,2,3
+    if i==2:
+        continue
+print("Continue will skip only that particualr value and display all values on the screen execpt that number!")
+#output is : 0,1,3,4
