@@ -106,3 +106,14 @@ for i in range(4): #0,1,2,3
         continue
 print("Continue will skip only that particualr value and display all values on the screen execpt that number!")
 #output is : 0,1,3,4
+
+#-------Absolute Values-----
+#for displaying absolute values I am using method called ABS()
+a=-5
+print(abs(a)) #abs() method helps to display on the screen
+
+#------ASCII Values dsiplying using
+# to calculate the ASCII values using tye keyword- ORD()
+b="B"
+print(ord(b))
+print(abs(ord(b)))
