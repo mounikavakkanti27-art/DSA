@@ -44,4 +44,8 @@
      EX-3: The quiet rooms was an eloquent reminder of how seriously everyone took the announcement.
      EX-4: She spoke eloquently about the immportence of teamwork.(In fluent, persuasive or moving way)
      EX-5: He is known accross the org for his eloquence during town halls.(Fluent , persuasive, and graceful speech or writing.)
-     
+
+8. Enunciate: To prononce words clearly and distinctly.
+     EX-1:Make sure you enunciate every syllable when you are speking in Mic.
+     EX-2: The Committee enunciated new set of guidelines for the project.   
+
